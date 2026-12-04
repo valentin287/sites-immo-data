@@ -1,6 +1,6 @@
 {
   "conseiller": "benjamin.gueneau",
-  "maj": "2026-11-27T13:20:35.176Z",
+  "maj": "2026-12-04T13:50:44.883Z",
   "avis": {
     "count": 100,
     "note": 4.9,
@@ -15,7 +15,7 @@
       "cp": "74150",
       "prix": 1680000,
       "prix_txt": "1 680 000 €",
-      "surface": "580 m²",
+      "surface": "460 m²",
       "pieces": "14 pièces",
       "chambres": "7 ch.",
       "statut": "",
@@ -41,8 +41,8 @@
       "ref": "470434BJG",
       "type": "Maison",
       "titre": "Maison / Ancienne étable",
-      "ville": "Marcellaz-Albanais",
-      "cp": "74150",
+      "ville": "Annecy",
+      "cp": "74000",
       "prix": 445000,
       "prix_txt": "445 000 €",
       "surface": "105 m²",
@@ -55,7 +55,7 @@
     {
       "ref": "466699BJG",
       "type": "Maison",
-      "titre": "Maison de village  avec studio indépendant et garage",
+      "titre": "Maison de village avec studio indépendant et garage",
       "ville": "Annecy",
       "cp": "74000",
       "prix": 499000,
