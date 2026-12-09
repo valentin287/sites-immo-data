@@ -1,6 +1,6 @@
 {
   "conseiller": "adele.kirmann",
-  "maj": "2026-12-08T04:44:07.671Z",
+  "maj": "2026-12-09T01:31:33.369Z",
   "avis": {
     "count": 55,
     "note": 5,
@@ -8,19 +8,34 @@
   },
   "enVente": [
     {
-      "ref": "440544KRD",
+      "ref": "470293KRD",
       "type": "Maison",
-      "titre": "Corps de ferme 278 m²",
+      "titre": "Maison de village avec terrasse et local commercial loué",
       "ville": "Collonges",
       "cp": "01550",
-      "prix": 670000,
-      "prix_txt": "670 000 €",
-      "surface": "278 m²",
-      "pieces": "9 pièces",
-      "chambres": "5 ch.",
+      "prix": 590000,
+      "prix_txt": "590 000 €",
+      "surface": "178 m²",
+      "pieces": "7 pièces",
+      "chambres": "4 ch.",
+      "statut": "",
+      "url": "https://www.proprietes-privees.com/annonces/470293KRD",
+      "image": "https://images.proprietes-privees.com/annonce/470293KRD/PROPRIETES-PRIVEES-470293KRD-1.jpg"
+    },
+    {
+      "ref": "470970KRD",
+      "type": "Maison",
+      "titre": "Maison de village en pierre de 200 m² avec jardin et garage",
+      "ville": "Collonges",
+      "cp": "01550",
+      "prix": 595000,
+      "prix_txt": "595 000 €",
+      "surface": "200 m²",
+      "pieces": "7 pièces",
+      "chambres": "4 ch.",
       "statut": "Exclusivité",
-      "url": "https://www.proprietes-privees.com/annonces/440544KRD",
-      "image": "https://images.proprietes-privees.com/annonce/440544KRD/PROPRIETES-PRIVEES-440544KRD-1.jpg"
+      "url": "https://www.proprietes-privees.com/annonces/470970KRD",
+      "image": "https://images.proprietes-privees.com/annonce/470970KRD/PROPRIETES-PRIVEES-470970KRD-1.jpg"
     },
     {
       "ref": "473422KRD",
@@ -43,8 +58,8 @@
       "titre": "Maison de village 112 m² avec jardin à Collonges (01550)",
       "ville": "Collonges",
       "cp": "01550",
-      "prix": 428000,
-      "prix_txt": "428 000 €",
+      "prix": 400000,
+      "prix_txt": "400 000 €",
       "surface": "112 m²",
       "pieces": "4 pièces",
       "chambres": "3 ch.",
@@ -98,21 +113,6 @@
       "image": "https://images.proprietes-privees.com/annonce/469407KRD/PROPRIETES-PRIVEES-469407KRD-1.jpg"
     },
     {
-      "ref": "470970KRD",
-      "type": "Maison",
-      "titre": "Maison de village en pierre de 200 m² avec jardin et garage",
-      "ville": "Collonges",
-      "cp": "01550",
-      "prix": 595000,
-      "prix_txt": "595 000 €",
-      "surface": "200 m²",
-      "pieces": "7 pièces",
-      "chambres": "4 ch.",
-      "statut": "Exclusivité",
-      "url": "https://www.proprietes-privees.com/annonces/470970KRD",
-      "image": "https://images.proprietes-privees.com/annonce/470970KRD/PROPRIETES-PRIVEES-470970KRD-1.jpg"
-    },
-    {
       "ref": "461578KRD",
       "type": "Appartement",
       "titre": "Appartement 92m2 4 pièces au centre de Valserhône 01200",
@@ -126,21 +126,6 @@
       "statut": "Exclusivité",
       "url": "https://www.proprietes-privees.com/annonces/461578KRD",
       "image": "https://images.proprietes-privees.com/annonce/461578KRD/PROPRIETES-PRIVEES-461578KRD-1.jpg"
-    },
-    {
-      "ref": "470293KRD",
-      "type": "Maison",
-      "titre": "Maison de village avec terrasse et local commercial loué",
-      "ville": "Collonges",
-      "cp": "01550",
-      "prix": 590000,
-      "prix_txt": "590 000 €",
-      "surface": "178 m²",
-      "pieces": "7 pièces",
-      "chambres": "4 ch.",
-      "statut": "",
-      "url": "https://www.proprietes-privees.com/annonces/470293KRD",
-      "image": "https://images.proprietes-privees.com/annonce/470293KRD/PROPRIETES-PRIVEES-470293KRD-1.jpg"
     },
     {
       "ref": "462167KRD",
