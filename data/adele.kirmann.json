@@ -1,12 +1,27 @@
 {
   "conseiller": "adele.kirmann",
-  "maj": "2026-12-10T19:04:17.138Z",
+  "maj": "2026-12-13T18:41:23.812Z",
   "avis": {
     "count": 55,
     "note": 5,
     "url": ""
   },
   "enVente": [
+    {
+      "ref": "474349KRD",
+      "type": "Maison",
+      "titre": "Chevrier 74520",
+      "ville": "Chevrier",
+      "cp": "74520",
+      "prix": 674000,
+      "prix_txt": "674 000 €",
+      "surface": "279 m²",
+      "pieces": "6 pièces",
+      "chambres": "3 ch.",
+      "statut": "Exclusivité",
+      "url": "https://www.proprietes-privees.com/annonces/474349KRD",
+      "image": "https://images.proprietes-privees.com/annonce/474349KRD/PROPRIETES-PRIVEES-474349KRD-1.jpg"
+    },
     {
       "ref": "474962KRD",
       "type": "Maison",
