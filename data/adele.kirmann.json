@@ -1,6 +1,6 @@
 {
   "conseiller": "adele.kirmann",
-  "maj": "2026-12-13T18:41:23.812Z",
+  "maj": "2026-12-14T20:14:23.913Z",
   "avis": {
     "count": 55,
     "note": 5,
@@ -21,6 +21,36 @@
       "statut": "Exclusivité",
       "url": "https://www.proprietes-privees.com/annonces/474349KRD",
       "image": "https://images.proprietes-privees.com/annonce/474349KRD/PROPRIETES-PRIVEES-474349KRD-1.jpg"
+    },
+    {
+      "ref": "457727KRD",
+      "type": "Maison",
+      "titre": "Maison individuelle récente 127 m²",
+      "ville": "Leaz",
+      "cp": "01200",
+      "prix": 438000,
+      "prix_txt": "438 000 €",
+      "surface": "127 m²",
+      "pieces": "5 pièces",
+      "chambres": "4 ch.",
+      "statut": "",
+      "url": "https://www.proprietes-privees.com/annonces/457727KRD",
+      "image": "https://images.proprietes-privees.com/annonce/457727KRD/PROPRIETES-PRIVEES-457727KRD-1.jpg"
+    },
+    {
+      "ref": "472965KRD",
+      "type": "Maison",
+      "titre": "Maison de village 4 pièces",
+      "ville": "Peron",
+      "cp": "01630",
+      "prix": 469000,
+      "prix_txt": "469 000 €",
+      "surface": "115 m²",
+      "pieces": "4 pièces",
+      "chambres": "3 ch.",
+      "statut": "Exclusivité",
+      "url": "https://www.proprietes-privees.com/annonces/472965KRD",
+      "image": "https://images.proprietes-privees.com/annonce/472965KRD/PROPRIETES-PRIVEES-472965KRD-1.jpg"
     },
     {
       "ref": "474962KRD",
@@ -171,36 +201,6 @@
       "statut": "Exclusivité",
       "url": "https://www.proprietes-privees.com/annonces/461578KRD",
       "image": "https://images.proprietes-privees.com/annonce/461578KRD/PROPRIETES-PRIVEES-461578KRD-1.jpg"
-    },
-    {
-      "ref": "472965KRD",
-      "type": "Maison",
-      "titre": "Maison de village 4 pièces",
-      "ville": "Peron",
-      "cp": "01630",
-      "prix": 469000,
-      "prix_txt": "469 000 €",
-      "surface": "115 m²",
-      "pieces": "4 pièces",
-      "chambres": "3 ch.",
-      "statut": "Exclusivité",
-      "url": "https://www.proprietes-privees.com/annonces/472965KRD",
-      "image": "https://images.proprietes-privees.com/annonce/472965KRD/PROPRIETES-PRIVEES-472965KRD-1.jpg"
-    },
-    {
-      "ref": "457727KRD",
-      "type": "Maison",
-      "titre": "Maison individuelle récente 127 m²",
-      "ville": "Collonges",
-      "cp": "01550",
-      "prix": 438000,
-      "prix_txt": "438 000 €",
-      "surface": "127 m²",
-      "pieces": "5 pièces",
-      "chambres": "4 ch.",
-      "statut": "",
-      "url": "https://www.proprietes-privees.com/annonces/457727KRD",
-      "image": "https://images.proprietes-privees.com/annonce/457727KRD/PROPRIETES-PRIVEES-457727KRD-1.jpg"
     },
     {
       "ref": "473263KRD",
